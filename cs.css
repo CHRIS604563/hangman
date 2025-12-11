@@ -1,0 +1,65 @@
+body{
+background-color: antiquewhite;
+
+  
+}
+
+.afterThis {
+  display: flex;           /* 1. Turn on Flexbox */
+  justify-content: center; /* 2. Centers items Horizontally (Left/Right) */
+  align-items: center;     /* 3. Centers items Vertically (Top/Bottom) */
+  
+  /* Keep your styling preferences */
+  list-style: none;
+  gap: 10px;
+}
+.hang-man{
+
+  display: flex;           /* 1. Turn on Flexbox */
+  justify-content: center; /* 2. Centers items Horizontally (Left/Right) */
+  align-items: center;     /* 3. Centers items Vertically (Top/Bottom) */
+  
+
+}
+.theBtn{
+
+  display: flex;
+  justify-content: center; /* 2. Centers items Horizontally (Left/Right) */
+  align-items: center; 
+  margin-top: 20px;   
+
+}
+
+.theMan{
+display: flex;
+justify-content: center;
+align-items: center;
+
+}
+.img-el{
+
+width: 200px;
+
+}
+
+.Tal{
+
+display: block;
+justify-content: center;
+align-items: center;
+
+}
+
+.Tal h1{
+
+  display: flex;
+  justify-content: center; /* 2. Centers items Horizontally (Left/Right) */
+  align-items: center; 
+  background-color: rgb(255, 0, 0);
+  border-radius: 20px;
+  margin-left: 20px;
+}
+
+.increDiv{
+width: 150px;
+}
